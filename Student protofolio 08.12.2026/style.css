@@ -1,0 +1,35 @@
+body {
+    background-color: rgb(241, 141, 157);
+    font-family: Arial;
+    text-align: center;
+}
+
+.basic-details {
+    background-color: white;
+    width: 200px;
+    color: rgb(69, 66, 225);
+    text-align: center;
+    margin: auto;
+}
+
+h2 {
+    color: rgb(15, 4, 99);
+    text-align: center;
+}
+
+footer {
+    font-size: 20px;
+    text-align: center;
+}
+
+.position {
+    display: block;
+    margin: auto;
+    width: 200px;
+    border-radius: 10px;
+}
+
+a {
+    display: block;
+    text-align: center;
+}
